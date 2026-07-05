@@ -1,0 +1,26 @@
+Ethiopia's Development Trajectory: Benchmarking Against Peer Economies Over 60 Years
+
+Tool: Jupyter Notebook
+Datasets: Ethiopia Economy and Growth, IMF World Economic Outlook
+
+This project investigates how Ethiopia's economic trajectory compares to peer countries (Kenya, Vietnam, Bangladesh, Rwanda) and whether there are structural inflection points that predict acceleration or stagnation.
+
+Steps:
+
+1. Setup: import pandas, matplotlib, seaborn; load Ethiopia economy CSV; annotate indicator categories; filter to key indicators (GDP growth, GDP per capita, trade % of GDP, FDI, inflation)
+
+2. Time series plots for each indicator 1990-2024; annotate major events (EPRDF rise, 2005 elections, GERD dam, Tigray conflict, Abiy reforms); use vertical line markers
+
+3. Load peer country data (or subset IMF WEO for Kenya, Vietnam, Bangladesh, Rwanda); normalize GDP per capita to 1990=100; overlay growth trajectories; annotate divergence points
+
+4. Structural change analysis: compute 5-year rolling growth rates; identify acceleration periods; scatter plot of investment rate vs. subsequent GDP growth; annotate whether Ethiopia follows the Asian development model
+
+5. Trade openness analysis: plot exports + imports / GDP over time for Ethiopia vs. peers; annotate trade policy regimes; does Ethiopia's low openness explain slower convergence?
+
+6. Sectoral shift: plot agriculture vs. industry vs. services % of GDP over time (if available in indicators); annotate structural transformation stage; compare to Vietnam's trajectory at similar GDP levels
+
+7. Inflation and macroeconomic stability: dual-axis plot of inflation and GDP growth; annotate periods where high inflation correlated with growth slowdowns; compare to peer patterns
+
+8. Build a simple growth decomposition: separate trend from cyclical component (HP filter); annotate trend breaks; estimate when Ethiopia could reach lower-middle-income status at current trend
+
+9. Final summary: key findings on Ethiopia's development trajectory, peer comparison insights, structural bottlenecks
